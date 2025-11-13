@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog | Магазин для животных</title>
+    <meta name="description" content="Магазин товаров для животных: корма, лежанки, домики для питомцев">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <header>
+        <h1>Dog</h1>
+        <nav>
+            <ul>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li>
+                    <button id="cart-btn" class="cart-icon" aria-label="Корзина">
+                        &#128722;
+                        <span id="cart-count">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="catalog">
+            <h2>Каталог товаров</h2>
+            <div id="products-container" class="products">
+                <!-- Товары будут добавлены сюда через JS -->
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>О нас</h2>
+            <p class="desc">Мы заботимся о комфорте и здоровье ваших питомцев. Наша миссия — предоставлять качественные товары для животных, которые делают их жизнь счастливее и здоровее.</p>
+            <h3>Что делает нас особенными?</h3>
+            <ul>
+                <li><b>Качественные товары.</b> Мы тщательно отбираем продукцию от проверенных производителей.</li>
+                <li><b>Забота о питомцах.</b> Все товары безопасны и комфортны для ваших животных.</li>
+                <li><b>Доступные цены.</b> Мы предлагаем competitive цены без потери качества.</li>
+                <li><b>Индивидуальный подход.</b> Помогаем подобрать товары с учетом особенностей вашего питомца.</li>
+            </ul>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Телефон: +7 (999) 123-45-67</p>
+            <p>Email: info@dog-shop.com</p>
+            <p>Адрес: г. Москва, ул. Цветочная, д. 15</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.373789630249!2d37.61763331593047!3d55.75582668055278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5a738fa419%3A0x7c347d4b4b22f5d!2z0JzQvtGB0LrQstCw!5e0!3m2!1sru!2sru!4v1647856782345!5m2!1sru!2sru" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dog. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-cart" class="close">&times;</span>
+            <h2>Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <p class="total">Итого: <span id="total-price">0 Р</span></p>
+            <button id="checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="1.js"></script>
+</body>
+</html>
